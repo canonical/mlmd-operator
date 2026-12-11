@@ -19,7 +19,7 @@ resources:
     type: oci-image
     description: Backing OCI image
     auto-fetch: true
-    upstream-source: docker.io/charmedkubeflow/ml-metadata:1.17.1-2011794-20261021115555
+    upstream-source: docker.io/charmedkubeflow/ml-metadata:1.17.1-2011794-20261201042259
 provides:
   grpc:
     interface: k8s-service
